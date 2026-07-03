@@ -1,0 +1,17 @@
+{
+  "/[businessSlug]/dashboard/page": "app/[businessSlug]/dashboard/page.js",
+  "/[businessSlug]/dashboard/products/page": "app/[businessSlug]/dashboard/products/page.js",
+  "/[businessSlug]/dashboard/sales/[saleId]/page": "app/[businessSlug]/dashboard/sales/[saleId]/page.js",
+  "/[businessSlug]/dashboard/sales/new/page": "app/[businessSlug]/dashboard/sales/new/page.js",
+  "/[businessSlug]/dashboard/sales/page": "app/[businessSlug]/dashboard/sales/page.js",
+  "/[businessSlug]/login/page": "app/[businessSlug]/login/page.js",
+  "/admin/businesses/page": "app/admin/businesses/page.js",
+  "/admin/contact-request/page": "app/admin/contact-request/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/admin/register-business/page": "app/admin/register-business/page.js",
+  "/admin/register-user/page": "app/admin/register-user/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/info/page": "app/info/page.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js"
+}

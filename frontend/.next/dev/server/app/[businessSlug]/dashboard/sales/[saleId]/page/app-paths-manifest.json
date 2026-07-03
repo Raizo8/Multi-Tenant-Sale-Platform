@@ -1,0 +1,3 @@
+{
+  "/[businessSlug]/dashboard/sales/[saleId]/page": "app/[businessSlug]/dashboard/sales/[saleId]/page.js"
+}
